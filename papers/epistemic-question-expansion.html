@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Epistemic Question Expansion in Small Language Models: Counterfactual Dilution Between Finding and Using Evidence</title>
+
+  <!-- Highwire Press tags for Google Scholar indexing -->
+  <meta name="citation_title" content="Epistemic Question Expansion in Small Language Models: Counterfactual Dilution Between Finding and Using Evidence">
+  <meta name="citation_author" content="Sajja, Shanmukha Anurag">
+  <meta name="citation_publication_date" content="2026/11/29">
+  <meta name="citation_online_date" content="2026/11/29">
+  <meta name="citation_technical_report_institution" content="Independent Researcher">
+  <meta name="citation_doi" content="10.5281/zenodo.24664576">
+  <meta name="citation_pdf_url" content="https://anurag2809.github.io/papers/epistemic_question_expansion_sajja_2026_v2.pdf">
+  <meta name="citation_abstract_html_url" content="https://anurag2809.github.io/papers/epistemic-question-expansion.html">
+  <meta name="citation_language" content="en">
+
+  <!-- Dublin Core fallback metadata -->
+  <meta name="DC.title" content="Epistemic Question Expansion in Small Language Models: Counterfactual Dilution Between Finding and Using Evidence">
+  <meta name="DC.creator" content="Sajja, Shanmukha Anurag">
+  <meta name="DC.issued" content="2026-11-29">
+  <meta name="DC.identifier" content="10.5281/zenodo.24664576">
+
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif; max-width: 780px; margin: 44px auto; padding: 0 20px; line-height: 1.65; color: #1a1a1a; }
+    h1 { font-size: 1.55rem; line-height: 1.3; margin-bottom: 10px; }
+    .meta { color: #4a5568; margin-bottom: 20px; font-size: 0.95rem; }
+    .btn { display: inline-block; background: #0b57d0; color: #fff; padding: 8px 16px; border-radius: 5px; text-decoration: none; font-weight: 600; margin-right: 10px; font-size: 0.92rem; }
+    .btn.secondary { background: #edf2f7; color: #1a202c; }
+    pre { background: #f7fafc; padding: 14px; border-radius: 6px; overflow-x: auto; font-size: 0.84rem; border: 1px solid #e2e8f0; }
+  </style>
+</head>
+<body>
+  <p><a href="../index.html">&larr; All Publications</a></p>
+  <h1>Epistemic Question Expansion in Small Language Models: Counterfactual Dilution Between Finding and Using Evidence</h1>
+  <div class="meta">
+    <strong>Shanmukha Anurag Sajja</strong> (Independent Researcher &middot; <a href="https://orcid.org/0009-0003-5822-8227">ORCID: 0009-0003-5822-8227</a>)<br>
+    Published: November 29, 2026 &middot; Version 2.0.0 &middot; DOI: <a href="https://doi.org/10.5281/zenodo.24664576">10.5281/zenodo.24664576</a>
+  </div>
+
+  <p>
+    <a class="btn" href="epistemic_question_expansion_sajja_2026_v2.pdf">Download PDF</a>
+    <a class="btn secondary" href="https://github.com/Anurag2809/epistemic-curiosity">Code, Prompts &amp; Raw Traces</a>
+    <a class="btn secondary" href="https://zenodo.org/records/24664576">Zenodo Record</a>
+  </p>
+
+  <h2>Abstract</h2>
+  <p>Language models asked to verify a compact claim can successfully gather the exact observation that falsifies their starting assumption and still output the original claim. Across 24 simulated experimental environments (<code>HiddenLensWorld</code>), ranking candidate experiments by Semantic Novelty, Predictive Entropy, and Boundary Sensitivity enables <code>Qwen2.5-3B-Instruct</code> (4-bit) to uncover 17 of 18 hidden environmental filters—yielding 23/24 (95.8%) exact world identification under a 1-line deterministic delta rule—yet the model's own final verdict matches ground truth in only 8/24 (33.3%) worlds. Repeating the full 24-world experiment on a second model family (<code>Llama-3.2-3B-Instruct</code>, 4-bit) reproduces the same gap: 21/24 (87.5%) under the deterministic delta rule versus 10/24 (41.7%) from the model's final verdict. To isolate when this synthesis failure occurs, we hold gathered evidence fixed across 30 filtered worlds and vary the number of ordinary, baseline-consistent readings (k in {0, 1, 2, 4, 8}) surrounding a single decisive contradicting observation. On <code>Qwen2.5-3B-Instruct</code>, belief-revision accuracy drops from 6/30 (20.0%) at k=0 to 0/30 (0.0%) (30/30 reversion to the starting claim) by k=4. Scaling to <code>Qwen2.5-7B-Instruct</code> achieves 30/30 (100.0%) accuracy when given the contradicting observation alone (k=0), yet still drops to 10/30 (33.3%) (63.3% reversion) when surrounded by k=8 ordinary readings. Complementary pilot studies on natural-language claims (N=20) and Low-Rank Adaptation (LoRA) weight updates (N=10 and N=14) show analogous re-compression loss, rapid question corruption under single-frame weight bias (10 LoRA steps), and strictly topic-local gains (6/6 covered vs. 2/4 unseen) under frame-explicit fine-tuning.</p>
+
+  <h2>BibTeX</h2>
+  <pre>@misc{sajja2026dilution,
+  author       = {Sajja, Shanmukha Anurag},
+  title        = {Epistemic Question Expansion in Small Language Models: Counterfactual Dilution Between Finding and Using Evidence},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {2.0.0},
+  doi          = {10.5281/zenodo.24664576},
+  url          = {https://anurag2809.github.io/papers/epistemic-question-expansion.html}
+}</pre>
+</body>
+</html>

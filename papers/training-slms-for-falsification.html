@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training Small Language Models for Falsification: Zero-Shortcut Verification Traces, Execution Interference, and Adapter Gating</title>
+
+  <!-- Highwire Press tags for Google Scholar indexing -->
+  <meta name="citation_title" content="Training Small Language Models for Falsification: Zero-Shortcut Verification Traces, Execution Interference, and Adapter Gating">
+  <meta name="citation_author" content="Sajja, Shanmukha Anurag">
+  <meta name="citation_publication_date" content="2026/12/02">
+  <meta name="citation_online_date" content="2026/12/02">
+  <meta name="citation_technical_report_institution" content="Independent Researcher">
+  <meta name="citation_doi" content="10.5281/zenodo.24770846">
+  <meta name="citation_pdf_url" content="https://anurag2809.github.io/papers/training_slms_for_falsification_sajja_2026_v1.pdf">
+  <meta name="citation_abstract_html_url" content="https://anurag2809.github.io/papers/training-slms-for-falsification.html">
+  <meta name="citation_language" content="en">
+
+  <!-- Dublin Core fallback metadata -->
+  <meta name="DC.title" content="Training Small Language Models for Falsification: Zero-Shortcut Verification Traces, Execution Interference, and Adapter Gating">
+  <meta name="DC.creator" content="Sajja, Shanmukha Anurag">
+  <meta name="DC.issued" content="2026-12-02">
+  <meta name="DC.identifier" content="10.5281/zenodo.24770846">
+
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif; max-width: 780px; margin: 44px auto; padding: 0 20px; line-height: 1.65; color: #1a1a1a; }
+    h1 { font-size: 1.55rem; line-height: 1.3; margin-bottom: 10px; }
+    .meta { color: #4a5568; margin-bottom: 20px; font-size: 0.95rem; }
+    .btn { display: inline-block; background: #0b57d0; color: #fff; padding: 8px 16px; border-radius: 5px; text-decoration: none; font-weight: 600; margin-right: 10px; font-size: 0.92rem; }
+    .btn.secondary { background: #edf2f7; color: #1a202c; }
+    pre { background: #f7fafc; padding: 14px; border-radius: 6px; overflow-x: auto; font-size: 0.84rem; border: 1px solid #e2e8f0; }
+  </style>
+</head>
+<body>
+  <p><a href="../index.html">&larr; All Publications</a></p>
+  <h1>Training Small Language Models for Falsification: Zero-Shortcut Verification Traces, Execution Interference, and Adapter Gating</h1>
+  <div class="meta">
+    <strong>Shanmukha Anurag Sajja</strong> (Independent Researcher &middot; <a href="https://orcid.org/0009-0003-5822-8227">ORCID: 0009-0003-5822-8227</a>)<br>
+    Published: December 2, 2026 &middot; Version 1.0.0 &middot; DOI: <a href="https://doi.org/10.5281/zenodo.24770846">10.5281/zenodo.24770846</a>
+  </div>
+
+  <p>
+    <a class="btn" href="training_slms_for_falsification_sajja_2026_v1.pdf">Download PDF</a>
+    <a class="btn secondary" href="https://github.com/Anurag2809/falsification-execution-tradeoff">Code, Benchmarks &amp; Raw Traces</a>
+    <a class="btn secondary" href="https://zenodo.org/records/24770846">Zenodo Record</a>
+  </p>
+
+  <h2>Abstract</h2>
+  <p>Small language models routinely exhibit counterfactual dilution: when testing a universal claim, a single observation that contradicts the baseline assumption is overridden as surrounding baseline-consistent observations accumulate. Existing agent frameworks work around this bottleneck externally via statistical wrappers or external state ledgers, leaving open whether falsification sensitivity can be trained directly into model weights—and whether doing so conflicts with everyday convergent execution (deterministic coding and majority-pattern summarization). Across four controlled Low-Rank Adaptation (LoRA) studies on <code>Qwen2.5-3B-Instruct</code>, <code>Llama-3.2-3B-Instruct</code>, and <code>Qwen2.5-7B-Instruct</code> (4-bit), we establish four findings. First, whereas standard trigger-vocabulary or single-pass JSON fine-tuning plateaus at 5.0%–45.0% out-of-distribution (OOD) recall at k=24 ordinary readings, constructing strictly paired counterfactuals with zero marginal token-label mutual information (I(w;v)=0) and supervising a compact row-by-row <code>#i: match | SHIFT</code> verification trace (k_train &le; 12) lifts zero-shot OOD exact attribution at k=24 (2x length extrapolation) from 0.0% (0/20) to 100.0% (20/20) with 100.0% (10/10) invariant specificity on both <code>Qwen2.5-3B</code> and <code>Llama-3.2-3B</code>. Second, convergent execution SFT improves majority-summary compliance (80.0% &rarr; 100.0% on <code>Qwen2.5-3B</code>; 25.0% &rarr; 75.0% on <code>Llama-3.2-3B</code>) while cutting k=0 OOD falsification attribution by 4x on <code>Qwen2.5-3B</code> (50.0% &rarr; 12.5%) and 2x on <code>Llama-3.2-3B</code> (16.7% &rarr; 8.3%). Third, pure falsification LoRA on <code>Llama-3.2-3B</code> lifts universality recall from 12.5% to 100.0% while degrading unit-tested Python pass@1 from 79.2% (19/24) to 45.8% (11/24); interleaving 50/50 execution and falsification data regularizes <code>Llama-3.2-3B</code> (75.0% coding, 95.8% falsification, 100.0% specificity) yet collapses zero-shift invariant specificity on <code>Qwen2.5-3B</code> from 100.0% (16/16) to 6.2% (1/16) at 280 steps. Gating a single falsification LoRA on/off in &lt;3 ms preserves clean base coding (87.5% and 79.2%) alongside 83.3% and 100.0% falsification recall. Fourth, on paraphrased natural-language science logs (N=32), both exact-string rules and pairwise neural-plus-OR-ledgers collapse to 0.0% specificity by k=8 via false-positive compounding, whereas in-context OOD falsification LoRA reaches 82.5% balanced accuracy at k=8 on <code>Qwen2.5-3B</code> and 100.0% at k=24 on <code>Llama-3.2-3B</code>.</p>
+
+  <h2>BibTeX</h2>
+  <pre>@misc{sajja2026falsification,
+  author       = {Sajja, Shanmukha Anurag},
+  title        = {Training Small Language Models for Falsification: Zero-Shortcut Verification Traces, Execution Interference, and Adapter Gating},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24770846},
+  url          = {https://anurag2809.github.io/papers/training-slms-for-falsification.html}
+}</pre>
+</body>
+</html>
